@@ -1,0 +1,16 @@
+{
+  "name": "rogger-apparels",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rogger Apparels Pvt Ltd - Premium Textiles & Apparel Platform (SvelteKit + Node.js + SQLite)",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "NODE_ENV=production node backend/server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

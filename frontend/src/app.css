@@ -1,0 +1,213 @@
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    font-family: 'DM Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+}
+
+.section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+}
+
+.container-custom {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 80rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-custom {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-custom {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.service-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  box-shadow: 0 20px 40px #0000001a;
+  transform: translateY(-4px);
+}
+
+.service-card img {
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover img {
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  align-items: center;
+  background-color: #1b4332;
+  border-radius: 0.5rem;
+  color: #fff;
+  display: inline-flex;
+  font-weight: 500;
+  gap: 0.5rem;
+  justify-content: center;
+  padding: 1rem 2rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #2d6a4f;
+  box-shadow: 0 10px 20px #1b433233;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  align-items: center;
+  background-color: #fff;
+  border: 2px solid #1b4332;
+  border-radius: 0.5rem;
+  color: #1b4332;
+  display: inline-flex;
+  font-weight: 500;
+  gap: 0.5rem;
+  justify-content: center;
+  padding: 1rem 2rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: #1b4332;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.input-light {
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  color: #111827;
+  padding: 0.875rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.input-light:focus {
+  border-color: #1b4332;
+  box-shadow: 0 0 0 3px #1b43321a;
+  outline: none;
+}
+
+.input-light::placeholder {
+  color: #9ca3af;
+}
+
+.whatsapp-btn {
+  align-items: center;
+  background-color: #25d366;
+  border-radius: 50%;
+  bottom: 24px;
+  box-shadow: 0 4px 20px #25d36666;
+  display: flex;
+  height: 60px;
+  justify-content: center;
+  position: fixed;
+  right: 24px;
+  transition: all 0.3s ease;
+  width: 60px;
+  z-index: 50;
+}
+
+.whatsapp-btn:hover {
+  box-shadow: 0 6px 24px #25d36680;
+  transform: scale(1.1);
+}
+
+.overline {
+  color: #1b4332;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.navbar-light {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: #fffc;
+  border-bottom: 1px solid #e5e7eb80;
+}
+
+.blog-card {
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.blog-card:hover {
+  box-shadow: 0 20px 40px #00000014;
+  transform: translateY(-4px);
+}
+
+.blog-card img {
+  transition: transform 0.5s ease;
+}
+
+.blog-card:hover img {
+  transform: scale(1.05);
+}
+
+.testimonial-card {
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+}
+
+.stat-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.badge-primary {
+  background: #1b4332;
+  border-radius: 2rem;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+}
+
+.badge-accent {
+  background: #d4a373;
+  border-radius: 2rem;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+}
