@@ -16,7 +16,7 @@
       image: '/images/textile-hero.jpg'
     },
     {
-      title: 'Bulk Trading',
+      title: 'Bulk Textile Trading',
       description: 'Wholesale solutions for businesses with competitive pricing.',
       image: '/images/bulk-trading.jpg'
     },
